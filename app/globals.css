@@ -1,0 +1,70 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- GLOBAL ---------- */
+html {
+  scroll-behavior: smooth;
+}
+
+html,
+body {
+  background-color: #050505;
+  color: white;
+  overflow-x: hidden;
+}
+
+/* ---------- TYPOGRAPHY ---------- */
+:root {
+  --font-playfair: 'Playfair Display', serif;
+  --font-inter: 'Inter', sans-serif;
+}
+
+/* ---------- MODIFIED: SUBTLE GLOW EFFECTS - soft cyan/teal that complements black and white ---------- */
+.hero-glow-subtle {
+  text-shadow: 
+    0 0 12px rgba(125, 211, 252, 0.2),  /* Soft cyan */
+    0 0 24px rgba(94, 234, 212, 0.15),  /* Soft teal */
+    0 0 36px rgba(125, 211, 252, 0.08); /* Very subtle */
+}
+
+/* ---------- MODIFIED: ECG GLOW EFFECT - medical green #00ff66 ---------- */
+.ecg-svg {
+  filter: drop-shadow(0 0 8px #00ff66) drop-shadow(0 0 16px rgba(0, 255, 102, 0.3));
+}
+
+/* ---------- CYAN TEXT GLOW - only for first two lines ---------- */
+.cyan-glow-subtle {
+  text-shadow: 
+    0 0 8px rgba(0, 212, 255, 0.3),
+    0 0 16px rgba(0, 212, 255, 0.15),
+    0 0 24px rgba(0, 212, 255, 0.08);
+}
+
+/* ---------- CARD FLIP ANIMATION ---------- */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+a,
+a:visited,
+a:hover,
+a:active {
+  color: white !important;
+  text-decoration: none !important;
+}
+
+
+
